@@ -108,12 +108,21 @@ function overall() {
     if (liq < 1) zero++;
     for (const t of [100, 1000, 10000, 100000]) if (liq >= t) withLiq[t]++;
   }
-  const ageDays = pools.map((p) => (NOW - p.created_ms) / DAY).filter(Number.isFinite);
+  // reduce rather than Math.max(...array): spread blows the stack past ~150k pools
+  let oldest = -Infinity;
+  let newest = Infinity;
+  for (const p of pools) {
+    const age = (NOW - p.created_ms) / DAY;
+    if (!Number.isFinite(age)) continue;
+    if (age > oldest) oldest = age;
+    if (age < newest) newest = age;
+  }
+  const have = Number.isFinite(oldest);
   return {
     pools: total,
     distinct_dexes: new Set(pools.map((p) => p.dex).filter(Boolean)).size,
-    oldest_days: ageDays.length ? +Math.max(...ageDays).toFixed(2) : null,
-    newest_hours: ageDays.length ? +(Math.min(...ageDays) * 24).toFixed(2) : null,
+    oldest_days: have ? +oldest.toFixed(2) : null,
+    newest_hours: have ? +(newest * 24).toFixed(2) : null,
     alive_now: withLiq,
     zero_liquidity: zero,
   };
