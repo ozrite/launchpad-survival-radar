@@ -1,0 +1,8 @@
+1|Launchpad Survival Radar. Most Solana tools tell you what pumped. This tells you which launchpads produce tokens that are still tradeable a week later.
+2|Fifty thousand, four hundred and thirty nine pools on one launchpad. Under two percent of them still held five thousand dollars of liquidity after one day. That number decides whether you can exit at all.
+3|So the whole app is one question, ranked. Pick a horizon, pick what counts as alive, and the table re sorts. Every caveat is printed on screen, not buried.
+4|Fluxbeam keeps ninety eight percent alive. Raydium CLMM, fifty nine. Orca, fifty four. Then it collapses: pump fun, one and a half percent of fifty thousand pools. Meteora DAMM, under one percent. The launchpad you choose moves your odds by more than a hundred times. The token never changed.
+5|Click a launchpad and you get its history, day by day, and the pools that survived. This is the part nobody publishes, because it makes the popular launchpads look bad.
+6|Underneath it is a single pass over Coingecko's onchain megafilter, newest pool first, snapshotting the reserve of every pool it walks. Survival is alive divided by created, per launchpad and per creation day. The written note is templated from the same JSON, so the prose cannot drift from the chart.
+7|Connect Phantom and the watchlist is keyed to the wallet, so the pools you care about follow you back.
+8|Built on Coingecko onchain data. Roughly a hundred and thirteen thousand Solana pools tracked, ranked, and written up. Launchpad Survival Radar. The factory matters more than the coin.
