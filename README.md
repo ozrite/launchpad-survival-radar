@@ -8,6 +8,8 @@ liquidity at 7 and 30 days. The result is a ranked table where the best and wors
 by more than an order of magnitude — a bigger effect on a token's fate than most of the analysis
 people do on the token itself.
 
+**Live:** https://cedar-tennis-tale-boss.trycloudflare.com · **Demo video (1:45):** https://x.com/_ozrite_/status/2131642788131520692
+
 Track: **Analytics, Data & Media** (Long Tail, Coingecko × Superteam, Dec 2026).
 
 ---
