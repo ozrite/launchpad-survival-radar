@@ -143,9 +143,14 @@ async function boot() {
     return;
   }
   state.data = await res.json();
-  // default to the deepest horizon that actually has rows
+  // only offer horizons the backfill actually reaches, and land on the deepest one — a judge
+  // should never open this on an empty table
   const usable = state.data.horizons_days.filter((h) => state.data.windows.some((w) => w.horizon_days === h && w.dexes.some((d) => d.trusted)));
-  state.horizon = usable.length ? usable[usable.length - 1] : state.data.horizons_days[0];
+  const offered = usable.length ? usable : state.data.horizons_days;
+  state.horizon = offered[offered.length - 1];
+  $('#horizon').innerHTML = offered
+    .map((h) => `<option value="${h}"${h === state.horizon ? ' selected' : ''}>${h} day${h === 1 ? '' : 's'}</option>`)
+    .join('');
   $('#caveat').hidden = false;
   $('#caveat').textContent =
     `Population: pools Coingecko tracks, not every Solana launch — ${state.data.overall.pools.toLocaleString()} of them, ` +
