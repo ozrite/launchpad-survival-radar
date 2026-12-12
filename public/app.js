@@ -156,7 +156,10 @@ async function boot() {
     `Population: pools Coingecko tracks, not every Solana launch — ${state.data.overall.pools.toLocaleString()} of them, ` +
     `${((100 * (state.data.overall.zero_liquidity || 0)) / (state.data.overall.pools || 1)).toFixed(1)}% already at zero liquidity. ` +
     `Absolute survival is therefore inflated; the ranking between launchpads is like-for-like.`;
-  $('#generated').textContent = 'generated ' + new Date(state.data.generated_at).toISOString().replace('T', ' ').slice(0, 16) + 'Z';
+  $('#generated').textContent =
+    'reserves observed ' +
+    (state.data.reserves_asof || state.data.generated_at).replace('T', ' ').slice(0, 16) +
+    'Z';
   loadStars();
   $('#horizon').value = String(state.horizon);
   $('#bar').value = String(state.bar);

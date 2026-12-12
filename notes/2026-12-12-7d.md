@@ -9,14 +9,14 @@ Across 358,310 tracked Solana pools (31.13 days of history), a pool created 7+ d
 | `raydium-clmm` | 252 | 356 | **70.8%** |
 | `moonshot` | 25 | 43 | **58.1%** |
 | `bags-fm` | 11 | 34 | **32.4%** |
-| `raydium-launchlab` | 84 | 269 | **31.2%** |
+| `raydium-launchlab` | 84 | 270 | **31.1%** |
 | `orca` | 75 | 242 | **31.0%** |
 
 At the bottom:
 
 - `manifest` — 0.0% (0/55)
 - `letsbonk-fun` — 0.0% (0/37)
-- `pump-fun` — 1.6% (330/20058)
+- `pump-fun` — 1.6% (333/20128)
 
 Picking the top launchpad instead of the bottom one is the difference between a coin that is probably still tradeable a week later and one that is almost certainly not. Nothing about the token itself is changing that — the factory is.
 
@@ -24,4 +24,4 @@ Picking the top launchpad instead of the bottom one is the difference between a 
 
 **Caveat.** Population is the pools Coingecko tracks, not every Solana launch; 13.5% of it is already at zero. Use the ranking, not the absolute rate. Launchpads under 15 pools are excluded.
 
-_Generated 2026-12-12T06:28:25.603Z · horizon 7d · bar $5,000 · Coingecko onchain API_
+_Generated 2026-12-12T06:32:29.153Z · horizon 7d · bar $5,000 · Coingecko onchain API_

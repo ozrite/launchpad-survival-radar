@@ -128,7 +128,10 @@ function overall() {
   };
 }
 
-const results = { generated_at: new Date().toISOString(), thresholds_usd: THRESHOLDS, horizons_days: HORIZONS, min_sample: MIN_SAMPLE, overall: overall(), windows: [] };
+// when the reserves were actually observed — they are a snapshot, not a live feed
+let reservesAsOf = null;
+try { reservesAsOf = fs.statSync(a.file).mtime.toISOString(); } catch { /* missing file */ }
+const results = { generated_at: new Date().toISOString(), reserves_asof: reservesAsOf, thresholds_usd: THRESHOLDS, horizons_days: HORIZONS, min_sample: MIN_SAMPLE, overall: overall(), windows: [] };
 for (const h of HORIZONS) {
   for (const t of THRESHOLDS) {
     results.windows.push({ horizon_days: h, min_usd: t, dexes: table(h, t), cohorts: cohorts(h, t) });
