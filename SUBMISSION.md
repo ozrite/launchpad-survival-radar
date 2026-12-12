@@ -73,6 +73,8 @@ product is a query over that endpoint.
 
 - 50 % of the score is quality, so #4 and #5 are the load-bearing answers: they show the data is the
   product and Solana is not decoration.
-- Do not claim 30-day numbers until the backfill covers them; at submission the honest depth is ~1 day
-  plus whatever has landed. Quote the 1-day window.
+- Depth is 8 days and rising, so the **7-day** window is now real — quote it, not the 1-day one.
+  At the $5k bar over 7 days: raydium-clmm 80.6% (29/36), orca 62.5% (25/40), then meteora-dbc 11.9%,
+  pumpswap 2.4% of 902, pump-fun 1.3% of 6,102, meteora-damm-v2 0.4% of 1,415.
+- Do not claim 30-day numbers until the backfill covers them (~22 days away).
 - Never paste the API key. It is not in the repo.
