@@ -13,6 +13,10 @@ Status: **answers ready · blocked only on the GitHub account (repo host) and th
 
 Local repo is committed and ready to push (19 files, 2.2 MB, one commit). Needs the account.
 
+**Live app (no install, for the judge):** https://cedar-tennis-tale-boss.trycloudflare.com
+Ephemeral tunnel — it dies if this machine sleeps. Re-issue before submitting:
+`cd /tmp/cf && ./node_modules/cloudflared/bin/cloudflared tunnel --url http://127.0.0.1:4173 --no-autoupdate`
+
 ## 2. Demo video, ≤3 min
 
 `https://x.com/_ozrite_/status/<id>`
