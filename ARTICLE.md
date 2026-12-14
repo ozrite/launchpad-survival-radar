@@ -106,7 +106,7 @@ node serve.mjs          # http://127.0.0.1:4173
 
 Ingest is resumable and rate-aware; the written note is templated from the same JSON the
 dashboard reads, so the prose cannot drift from the chart. Live instance:
-<https://cedar-tennis-tale-boss.trycloudflare.com>.
+<https://aadbf8d639cffbbb-38-249-28-109.serveousercontent.com>.
 
 Data: Coingecko onchain API, `onchain/pools/megafilter`. Built during the hackathon, one
 author, no affiliation with any launchpad named here.
