@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Launchpad Survival Radar — Solana</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="dot"></div>
+    <div>
+      <h1>Launchpad Survival Radar</h1>
+      <p class="sub">Which Solana launchpads produce tokens that still hold liquidity?</p>
+    </div>
+  </div>
+  <div class="controls">
+    <label class="seg">Horizon
+      <select id="horizon"><option value="1">1 day</option><option value="7" selected>7 days</option><option value="30">30 days</option></select>
+    </label>
+    <label class="seg">Alive means
+      <select id="bar"><option value="1000">≥ $1,000</option><option value="5000" selected>≥ $5,000</option><option value="10000">≥ $10,000</option></select>
+    </label>
+    <button id="wallet" class="wallet">Connect wallet</button>
+  </div>
+</header>
+
+<div id="caveat" class="caveat" hidden></div>
+
+<main>
+  <section class="stats" id="stats"></section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>Launchpad survival ranking</h2>
+      <p class="hint" id="rankHint"></p>
+    </div>
+    <div id="table" class="table"></div>
+  </section>
+
+  <section class="panel" id="detailPanel" hidden>
+    <div class="panel-head">
+      <h2 id="detailTitle"></h2>
+      <button class="ghost" id="closeDetail">Close</button>
+    </div>
+    <div id="detailBody"></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><h2>Read of the week</h2></div>
+    <div id="note" class="note">No note generated yet. Run <code>node notes.mjs</code>.</div>
+  </section>
+</main>
+
+<footer>
+  <span>Data: Coingecko onchain API · pools, OHLCV, security</span>
+  <span id="generated"></span>
+</footer>
+
+<script src="/app.js" type="module"></script>
+</body>
+</html>

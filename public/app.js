@@ -137,7 +137,7 @@ function render() {
 }
 
 async function boot() {
-  const res = await fetch('/data/survival.json');
+  const res = await fetch('./data/survival.json');
   if (!res.ok) {
     $('#table').innerHTML = '<div class="empty">survival.json missing — run <code>node survivors.mjs</code>.</div>';
     return;
@@ -168,7 +168,7 @@ async function boot() {
   $('#wallet').onclick = connect;
   $('#closeDetail').onclick = () => ($('#detailPanel').hidden = true);
   render();
-  fetch('/notes/latest.md').then((r) => (r.ok ? r.text() : null)).then((t) => {
+  fetch('./notes/latest.md').then((r) => (r.ok ? r.text() : null)).then((t) => {
     if (t) $('#note').innerHTML = md(t);
   });
 }
