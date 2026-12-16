@@ -2,7 +2,7 @@
 
 ## Ranking
 
-Across 490,621 tracked Solana pools (41.83 days of history), a pool created 1+ days ago still holds at least $1,000 in 57.8% of cases. That number is the wrong thing to look at, because it hides a fork:
+Across 490,621 tracked Solana pools (41.85 days of history), a pool created 1+ days ago still holds at least $1,000 in 57.8% of cases. That number is the wrong thing to look at, because it hides a fork:
 
 | Launchpad | Survived | Of | Rate |
 |---|---|---|---|
@@ -24,4 +24,4 @@ Picking the top launchpad instead of the bottom one is the difference between a 
 
 **Caveat.** Population is the pools Coingecko tracks, not every Solana launch; 13.4% of it is already at zero. Use the ranking, not the absolute rate. Launchpads under 25 pools are excluded.
 
-_Generated 2026-12-16T08:38:32.512Z · horizon 1d · bar $1,000 · Coingecko onchain API_
+_Generated 2026-12-16T09:08:21.543Z · horizon 1d · bar $1,000 · Coingecko onchain API_
