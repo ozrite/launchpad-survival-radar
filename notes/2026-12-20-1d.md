@@ -24,4 +24,4 @@ Picking the top launchpad instead of the bottom one is the difference between a 
 
 **Caveat.** Population is the pools Coingecko tracks, not every Solana launch; 21.8% of it is already at zero. Use the ranking, not the absolute rate. Launchpads under 25 pools are excluded.
 
-_Generated 2026-12-20T07:35:33.640Z · horizon 1d · bar $1,000 · Coingecko onchain API_
+_Generated 2026-12-20T07:43:11.411Z · horizon 1d · bar $1,000 · Coingecko onchain API_
