@@ -102,8 +102,11 @@ async function runBatches() {
     for (let i = 0; i < WORKERS && page + i < last; i++) batch.push(page + i);
     const got = await Promise.all(batch.map((p) => pull(p).catch(() => null)));
     const rows = [];
-    for (const g of got) {
-      if (g === null || Array.isArray(g)) continue;
+    let firstFail = -1;
+    for (let i = 0; i < got.length; i++) {
+      const g = got[i];
+      if (g === null) { if (firstFail < 0) firstFail = batch[i]; continue; }
+      if (Array.isArray(g)) continue;
       rows.push(...(g.rows || []));
       if (g.stop) exhausted = true;
     }
@@ -112,6 +115,13 @@ async function runBatches() {
       kept += rows.length;
     }
     pagesDone += batch.length;
+    if (firstFail >= 0) {
+      // a page stayed unreadable after retries — hold the cursor there so nothing is skipped
+      page = firstFail;
+      fs.writeFileSync(cursorFile, JSON.stringify({ nextPage: page, cutoffDays: DAYS, updated: new Date().toISOString() }));
+      process.stderr.write(`page ${firstFail} unreadable after retries — cursor held at ${page}\n`);
+      break;
+    }
     page += batch.length;
     fs.writeFileSync(cursorFile, JSON.stringify({ nextPage: page, cutoffDays: DAYS, updated: new Date().toISOString() }));
     if (pagesDone % 50 === 0 || exhausted) process.stderr.write(`${pagesDone}p +${kept} total ${seen.size}${exhausted ? ' (cutoff)' : ''}\n`);
