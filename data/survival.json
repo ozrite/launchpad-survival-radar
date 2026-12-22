@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T06:43:14.204Z",
-  "reserves_asof": "2026-12-22T06:43:13.256Z",
+  "generated_at": "2026-12-22T07:12:45.687Z",
+  "reserves_asof": "2026-12-22T07:12:44.683Z",
   "thresholds_usd": [
     100,
     1000,
@@ -15,8 +15,8 @@
   "overall": {
     "pools": 551270,
     "distinct_dexes": 26,
-    "oldest_days": 47.75,
-    "newest_hours": 189.35,
+    "oldest_days": 47.77,
+    "newest_hours": 189.84,
     "alive_now": {
       "0": 551270,
       "100": 368499,
@@ -14812,17 +14812,23 @@
         },
         {
           "dex": "bags-fm",
-          "created": 30,
-          "alive": 30,
+          "created": 31,
+          "alive": 31,
           "survival_pct": 100,
-          "median_alive_usd": 1741.3084,
-          "median_vol_h24": 7,
+          "median_alive_usd": 1751.1662,
+          "median_vol_h24": 6,
           "top_alive": [
             {
               "symbol": "CASHTAG",
               "name": "CASHTAG / SOL",
               "pool": "AEaHat4vxbCQLGswDRj4mW6jPo9q6UFuiyMUHCdrsHGQ",
               "usd": 18425.0387
+            },
+            {
+              "symbol": "PRRR",
+              "name": "PRRR / SOL",
+              "pool": "26ZWfPHNMhtbq5h6uPUS8z3Y292M9xFFmvzrtmFiGBXL",
+              "usd": 12209.6564
             },
             {
               "symbol": "PARTY",
@@ -14859,20 +14865,9 @@
               "name": "ONBOARDING / SOL",
               "pool": "C1wD6GUnKSd2idmMeY8pUCTTKCPEgY6oQSokp1xNssAF",
               "usd": 1957.1077
-            },
-            {
-              "symbol": "FINNHQ",
-              "name": "FINNHQ / SOL",
-              "pool": "TTKF8DVm3asig6W9G8nt87bMmMtmhmsMisFNRvdzhZ2",
-              "usd": 1945.7552
             }
           ],
           "cohort": [
-            {
-              "day": "2026-11-07",
-              "created": 10,
-              "survival_pct": 100
-            },
             {
               "day": "2026-11-08",
               "created": 2,
@@ -14916,6 +14911,11 @@
             {
               "day": "2026-11-20",
               "created": 2,
+              "survival_pct": 100
+            },
+            {
+              "day": "2026-11-22",
+              "created": 1,
               "survival_pct": 100
             }
           ],
@@ -15145,10 +15145,10 @@
         },
         {
           "dex": "pump-fun",
-          "created": 7372,
-          "alive": 7160,
-          "survival_pct": 97.12,
-          "median_alive_usd": 2339.8057,
+          "created": 7377,
+          "alive": 7164,
+          "survival_pct": 97.11,
+          "median_alive_usd": 2339.5462500000003,
           "median_vol_h24": 74,
           "top_alive": [
             {
@@ -15248,8 +15248,8 @@
             },
             {
               "day": "2026-11-22",
-              "created": 133,
-              "survival_pct": 92.5
+              "created": 138,
+              "survival_pct": 92
             }
           ],
           "trusted": true
@@ -15478,10 +15478,10 @@
         },
         {
           "dex": "pumpswap",
-          "created": 2495,
-          "alive": 2056,
-          "survival_pct": 82.4,
-          "median_alive_usd": 1486.93235,
+          "created": 2496,
+          "alive": 2057,
+          "survival_pct": 82.41,
+          "median_alive_usd": 1486.9167,
           "median_vol_h24": 754,
           "top_alive": [
             {
@@ -15581,8 +15581,8 @@
             },
             {
               "day": "2026-11-22",
-              "created": 37,
-              "survival_pct": 91.9
+              "created": 38,
+              "survival_pct": 92.1
             }
           ],
           "trusted": true
@@ -15811,9 +15811,9 @@
         },
         {
           "dex": "meteora-damm-v2",
-          "created": 27306,
+          "created": 27380,
           "alive": 398,
-          "survival_pct": 1.46,
+          "survival_pct": 1.45,
           "median_alive_usd": 1899.5424,
           "median_vol_h24": 13,
           "top_alive": [
@@ -15914,7 +15914,7 @@
             },
             {
               "day": "2026-11-22",
-              "created": 1138,
+              "created": 1212,
               "survival_pct": 0.4
             }
           ],
@@ -16590,9 +16590,9 @@
         },
         {
           "day": "2026-11-22",
-          "created": 1333,
-          "alive": 182,
-          "survival_pct": 13.65
+          "created": 1414,
+          "alive": 188,
+          "survival_pct": 13.3
         }
       ]
     },
@@ -16713,17 +16713,23 @@
         },
         {
           "dex": "bags-fm",
-          "created": 30,
-          "alive": 30,
+          "created": 31,
+          "alive": 31,
           "survival_pct": 100,
-          "median_alive_usd": 1741.3084,
-          "median_vol_h24": 7,
+          "median_alive_usd": 1751.1662,
+          "median_vol_h24": 6,
           "top_alive": [
             {
               "symbol": "CASHTAG",
               "name": "CASHTAG / SOL",
               "pool": "AEaHat4vxbCQLGswDRj4mW6jPo9q6UFuiyMUHCdrsHGQ",
               "usd": 18425.0387
+            },
+            {
+              "symbol": "PRRR",
+              "name": "PRRR / SOL",
+              "pool": "26ZWfPHNMhtbq5h6uPUS8z3Y292M9xFFmvzrtmFiGBXL",
+              "usd": 12209.6564
             },
             {
               "symbol": "PARTY",
@@ -16760,20 +16766,9 @@
               "name": "ONBOARDING / SOL",
               "pool": "C1wD6GUnKSd2idmMeY8pUCTTKCPEgY6oQSokp1xNssAF",
               "usd": 1957.1077
-            },
-            {
-              "symbol": "FINNHQ",
-              "name": "FINNHQ / SOL",
-              "pool": "TTKF8DVm3asig6W9G8nt87bMmMtmhmsMisFNRvdzhZ2",
-              "usd": 1945.7552
             }
           ],
           "cohort": [
-            {
-              "day": "2026-11-07",
-              "created": 10,
-              "survival_pct": 100
-            },
             {
               "day": "2026-11-08",
               "created": 2,
@@ -16817,6 +16812,11 @@
             {
               "day": "2026-11-20",
               "created": 2,
+              "survival_pct": 100
+            },
+            {
+              "day": "2026-11-22",
+              "created": 1,
               "survival_pct": 100
             }
           ],
@@ -16935,10 +16935,10 @@
         },
         {
           "dex": "pump-fun",
-          "created": 7372,
-          "alive": 6909,
-          "survival_pct": 93.72,
-          "median_alive_usd": 2369.2236,
+          "created": 7377,
+          "alive": 6913,
+          "survival_pct": 93.71,
+          "median_alive_usd": 2369.0998,
           "median_vol_h24": 74,
           "top_alive": [
             {
@@ -17038,8 +17038,8 @@
             },
             {
               "day": "2026-11-22",
-              "created": 133,
-              "survival_pct": 88
+              "created": 138,
+              "survival_pct": 87.7
             }
           ],
           "trusted": true
@@ -17268,10 +17268,10 @@
         },
         {
           "dex": "pumpswap",
-          "created": 2495,
-          "alive": 1945,
+          "created": 2496,
+          "alive": 1946,
           "survival_pct": 77.96,
-          "median_alive_usd": 1527.4856,
+          "median_alive_usd": 1527.13635,
           "median_vol_h24": 754,
           "top_alive": [
             {
@@ -17371,8 +17371,8 @@
             },
             {
               "day": "2026-11-22",
-              "created": 37,
-              "survival_pct": 89.2
+              "created": 38,
+              "survival_pct": 89.5
             }
           ],
           "trusted": true
@@ -17712,7 +17712,7 @@
         },
         {
           "dex": "meteora-damm-v2",
-          "created": 27306,
+          "created": 27380,
           "alive": 233,
           "survival_pct": 0.85,
           "median_alive_usd": 2448.3989688511,
@@ -17815,7 +17815,7 @@
             },
             {
               "day": "2026-11-22",
-              "created": 1138,
+              "created": 1212,
               "survival_pct": 0.2
             }
           ],
@@ -18443,9 +18443,9 @@
         },
         {
           "day": "2026-11-22",
-          "created": 1333,
-          "alive": 171,
-          "survival_pct": 12.83
+          "created": 1414,
+          "alive": 177,
+          "survival_pct": 12.52
         }
       ]
     },
@@ -19120,6 +19120,81 @@
           "trusted": true
         },
         {
+          "dex": "bags-fm",
+          "created": 31,
+          "alive": 2,
+          "survival_pct": 6.45,
+          "median_alive_usd": 15317.34755,
+          "median_vol_h24": 6,
+          "top_alive": [
+            {
+              "symbol": "CASHTAG",
+              "name": "CASHTAG / SOL",
+              "pool": "AEaHat4vxbCQLGswDRj4mW6jPo9q6UFuiyMUHCdrsHGQ",
+              "usd": 18425.0387
+            },
+            {
+              "symbol": "PRRR",
+              "name": "PRRR / SOL",
+              "pool": "26ZWfPHNMhtbq5h6uPUS8z3Y292M9xFFmvzrtmFiGBXL",
+              "usd": 12209.6564
+            }
+          ],
+          "cohort": [
+            {
+              "day": "2026-11-08",
+              "created": 2,
+              "survival_pct": 0
+            },
+            {
+              "day": "2026-11-09",
+              "created": 3,
+              "survival_pct": 0
+            },
+            {
+              "day": "2026-11-11",
+              "created": 1,
+              "survival_pct": 100
+            },
+            {
+              "day": "2026-11-12",
+              "created": 1,
+              "survival_pct": 0
+            },
+            {
+              "day": "2026-11-14",
+              "created": 1,
+              "survival_pct": 0
+            },
+            {
+              "day": "2026-11-17",
+              "created": 1,
+              "survival_pct": 0
+            },
+            {
+              "day": "2026-11-18",
+              "created": 4,
+              "survival_pct": 0
+            },
+            {
+              "day": "2026-11-19",
+              "created": 1,
+              "survival_pct": 0
+            },
+            {
+              "day": "2026-11-20",
+              "created": 2,
+              "survival_pct": 0
+            },
+            {
+              "day": "2026-11-22",
+              "created": 1,
+              "survival_pct": 100
+            }
+          ],
+          "trusted": true
+        },
+        {
           "dex": "meteora-dbc",
           "created": 74,
           "alive": 3,
@@ -19201,79 +19276,10 @@
           "trusted": true
         },
         {
-          "dex": "bags-fm",
-          "created": 30,
-          "alive": 1,
-          "survival_pct": 3.33,
-          "median_alive_usd": 18425.0387,
-          "median_vol_h24": 7,
-          "top_alive": [
-            {
-              "symbol": "CASHTAG",
-              "name": "CASHTAG / SOL",
-              "pool": "AEaHat4vxbCQLGswDRj4mW6jPo9q6UFuiyMUHCdrsHGQ",
-              "usd": 18425.0387
-            }
-          ],
-          "cohort": [
-            {
-              "day": "2026-11-07",
-              "created": 10,
-              "survival_pct": 0
-            },
-            {
-              "day": "2026-11-08",
-              "created": 2,
-              "survival_pct": 0
-            },
-            {
-              "day": "2026-11-09",
-              "created": 3,
-              "survival_pct": 0
-            },
-            {
-              "day": "2026-11-11",
-              "created": 1,
-              "survival_pct": 100
-            },
-            {
-              "day": "2026-11-12",
-              "created": 1,
-              "survival_pct": 0
-            },
-            {
-              "day": "2026-11-14",
-              "created": 1,
-              "survival_pct": 0
-            },
-            {
-              "day": "2026-11-17",
-              "created": 1,
-              "survival_pct": 0
-            },
-            {
-              "day": "2026-11-18",
-              "created": 4,
-              "survival_pct": 0
-            },
-            {
-              "day": "2026-11-19",
-              "created": 1,
-              "survival_pct": 0
-            },
-            {
-              "day": "2026-11-20",
-              "created": 2,
-              "survival_pct": 0
-            }
-          ],
-          "trusted": true
-        },
-        {
           "dex": "pumpswap",
-          "created": 2495,
+          "created": 2496,
           "alive": 70,
-          "survival_pct": 2.81,
+          "survival_pct": 2.8,
           "median_alive_usd": 18333.59475,
           "median_vol_h24": 754,
           "top_alive": [
@@ -19374,17 +19380,17 @@
             },
             {
               "day": "2026-11-22",
-              "created": 37,
-              "survival_pct": 5.4
+              "created": 38,
+              "survival_pct": 5.3
             }
           ],
           "trusted": true
         },
         {
           "dex": "pump-fun",
-          "created": 7372,
+          "created": 7377,
           "alive": 111,
-          "survival_pct": 1.51,
+          "survival_pct": 1.5,
           "median_alive_usd": 24459.0454,
           "median_vol_h24": 74,
           "top_alive": [
@@ -19485,15 +19491,15 @@
             },
             {
               "day": "2026-11-22",
-              "created": 133,
-              "survival_pct": 2.3
+              "created": 138,
+              "survival_pct": 2.2
             }
           ],
           "trusted": true
         },
         {
           "dex": "meteora-damm-v2",
-          "created": 27306,
+          "created": 27380,
           "alive": 29,
           "survival_pct": 0.11,
           "median_alive_usd": 26326.6374,
@@ -19596,7 +19602,7 @@
             },
             {
               "day": "2026-11-22",
-              "created": 1138,
+              "created": 1212,
               "survival_pct": 0
             }
           ],
@@ -20138,9 +20144,9 @@
         },
         {
           "day": "2026-11-22",
-          "created": 1333,
-          "alive": 11,
-          "survival_pct": 0.83
+          "created": 1414,
+          "alive": 12,
+          "survival_pct": 0.85
         }
       ]
     }
